@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:52e7e3f365c9b9bcf2895c311b4f9bcdeeb4bc747f0b6eb29c414550dc94360a@fussba
- ll-spielplan-kalender
-DTSTAMP:20261021T183423Z
-DTSTART;TZID=Europe/Berlin:20260926T163000
-DTEND;TZID=Europe/Berlin:20260926T181500
-SUMMARY:SG Nieder-Roden - SG Hainhausen (1:6)
-DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/sg-niede
- r-roden-sg-hainhausen/-/spiel/031FP6IU58000000VS5489BTVVG7L386
-URL:https://www.fussball.de/spiel/sg-nieder-roden-sg-hainhausen/-/spiel/031
- FP6IU58000000VS5489BTVVG7L386
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:e2ca51aff712c06fcc7d2a2c2dcc08906293a01acc8b881cb3e34b4c6cb0f84a@fussba
  ll-spielplan-kalender
 DTSTAMP:20261021T183423Z
@@ -176,16 +162,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:6a423d34baf5d44d54fbf2f39d8a44867db7abe64c638e14612a33ff91fc9715@fussba
  ll-spielplan-kalender
-DTSTAMP:20261124T152736Z
+DTSTAMP:20261208T160814Z
 DTSTART;TZID=Europe/Berlin:20261207T180000
 DTEND;TZID=Europe/Berlin:20261207T194500
-SUMMARY:SG Nieder-Roden - FC Dietzenbach II
-DESCRIPTION:Wettbewerb: Kreisfreundschaftsspiele\nhttps://www.fussball.de/s
- piel/sg-nieder-roden-fc-dietzenbach-ii/-/spiel/032Q41P9U4000000VS5489BUVT7
- T9F23
+SUMMARY:[Ausfall] SG Nieder-Roden - FC Dietzenbach II
+DESCRIPTION:Wettbewerb: Kreisfreundschaftsspiele\nStatus: Ausfall\nhttps://
+ www.fussball.de/spiel/sg-nieder-roden-fc-dietzenbach-ii/-/spiel/032Q41P9U4
+ 000000VS5489BUVT7T9F23
 URL:https://www.fussball.de/spiel/sg-nieder-roden-fc-dietzenbach-ii/-/spiel
  /032Q41P9U4000000VS5489BUVT7T9F23
-STATUS:CONFIRMED
+STATUS:CANCELLED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
@@ -320,6 +306,21 @@ DESCRIPTION:Wettbewerb: 1.Kreisklasse/Kreisklasse\nhttps://www.fussball.de/
  58
 URL:https://www.fussball.de/spiel/svg-steinheim-sg-nieder-roden/-/spiel/032
  BCJOV5S000000VS5489BTVU989P58
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:62563f52136e1cd9d6239682e07b352daaf7ba4faa9ae4d5cd18815b7d757af0@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261208T160814Z
+DTSTART;TZID=Europe/Berlin:20270508T100000
+DTEND;TZID=Europe/Berlin:20270508T114500
+SUMMARY:SG Nieder-Roden - JFV 2014 Dreieich
+DESCRIPTION:Wettbewerb: 1.Kreisklasse/Kreisklasse\nhttps://www.fussball.de/
+ spiel/sg-nieder-roden-jfv-2014-dreieich/-/spiel/032BCJOVBG000000VS5489BTVU
+ 989P58
+URL:https://www.fussball.de/spiel/sg-nieder-roden-jfv-2014-dreieich/-/spiel
+ /032BCJOVBG000000VS5489BTVU989P58
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
